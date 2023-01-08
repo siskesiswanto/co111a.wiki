@@ -8,16 +8,16 @@ RISC is a computer architecture or modern computing architecture with the simple
 
 Various applications for RISC-V include:
 
-Artificial intelligence
-Augmented reality
-Automotive
-Cloud servers
-Computer devices and controllers
-General purpose processors
-Internet of Things
-Machine learning
-Network edge
-Virtual reality
+* Artificial intelligence
+* Augmented reality
+* Automotive
+* Cloud servers
+* Computer devices and controllers
+* General purpose processors
+* Internet of Things
+* Machine learning
+* Network edge
+* Virtual reality
 
 RISC-V Characteristics
 
